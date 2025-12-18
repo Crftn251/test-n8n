@@ -1,0 +1,19 @@
+{
+  "name": "n8n-kos",
+  "private": true,
+  "type": "module",
+  "description": "Sync n8n Workflows as JSON files (pull/edit/push) via n8n Public API and API key.",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "pull": "node ./scripts/n8n-sync.mjs pull",
+    "pull:active": "node ./scripts/n8n-sync.mjs pull --active",
+    "push": "node ./scripts/n8n-sync.mjs push",
+    "push:dry": "node ./scripts/n8n-sync.mjs push --dry-run",
+    "wf:export": "node ./scripts/workflow-editor.mjs export --interactive",
+    "wf:import": "node ./scripts/workflow-editor.mjs import --interactive"
+  }
+}
+
+

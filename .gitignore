@@ -1,0 +1,13 @@
+.DS_Store
+.env
+.env.*
+!env.example
+
+workflows/.cache/
+workflows/.tmp/
+
+# Workflow Editor Export (lokale Arbeitskopie, wird jederzeit per wf-export regeneriert)
+workflow_editor/
+!workflow_editor/.gitkeep
+
+
